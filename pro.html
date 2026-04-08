@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<style>
+body{
+font-family: Arial;
+background:#181717;
+text-align:center;
+}
+
+.container{
+width:300px;
+margin:120px auto;
+padding:20px;
+background:white;
+border-radius:8px;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:darkblue;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Management Login</h2>
+
+<form action="/login" method="post">
+
+<input type="text" name="username" placeholder="Username" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+<script>
+console.log("Login Page Loaded");
+</script>
+
+</body>
+</html>
